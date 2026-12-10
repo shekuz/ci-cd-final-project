@@ -1,4 +1,4 @@
-# CI/CD Tools and Practices Final Project Template
+# ci-cd-final-project: CI/CD Tools and Practices Final Project
 
 This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
 
@@ -25,6 +25,10 @@ exit
 ```
 
 ## Tasks
+
+**Project name:** ci-cd-final-project
+
+This project builds a CI/CD pipeline for a Python service using GitHub Actions (flake8 linting and nose unit tests), Tekton tasks (cleanup, flake8, nose, build) and an OpenShift pipeline that deploys the app to the lab cluster.
 
 
 ## License
